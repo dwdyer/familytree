@@ -127,7 +127,7 @@ class Person(models.Model):
         if self.known_as:
             name = name + ' "{0}"'.format(self.known_as)
         if self.maiden_name != '' and self.maiden_name != self.surname:
-            return name + ' ' + (self.maiden_name if use_maiden_name else self.surname_cap() + u' (n\xe9e ' + self.birth_surname_cap() + ')')
+            return name + ' ' + (self.maiden_name if use_maiden_name else self.surname_cap() + u' (n\xe9e ' + self._capitalise_name(self.maiden_name) + ')')
         else:
             return name + ' ' + self.surname_cap()
 
