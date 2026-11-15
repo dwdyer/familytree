@@ -1,12 +1,13 @@
 asgiref==3.10.0
+backoff==2.2.1
 boto3==1.40.69
 botocore==1.40.69
 certifi==2026.10.19
 chardet==3.0.4
 charset-normalizer==2.0.2
-Django==4.2.30
+Django==5.2.17
 django-common-helpers==0.9.0
-django-cron==0.6.0
+django-cron @ git+https://github.com/jorenham/django-cron.git@ef73c9ac8f33ff9bfa0772ec8c39b84dac47b7b2
 django-dbbackup==4.3.0
 django-mathfilters==0.3.0
 django-settings-export==1.0.3
@@ -15,13 +16,13 @@ django-stronghold==0.3.0
 django-taggit==6.1.0
 django-tinymce==4.1.0
 docutils==0.14
-easy-thumbnails==2.8.5
+easy-thumbnails==2.10.1
 idna==3.15
 jmespath==0.9.3
 mysqlclient==2.2.8
 olefile==0.44
 opencage==2.3.0
-Pillow==13.0.0
+pillow==13.0.0
 python-dateutil==2.8.2
 pytz==2018.7
 requests==2.33.0
@@ -29,5 +30,5 @@ s3transfer==0.14.0
 six==1.16.0
 sqlparse==0.6.0
 typing==3.5.2.2
-typing-extensions==4.15.0
+typing_extensions==4.15.0
 urllib3==2.8.0
