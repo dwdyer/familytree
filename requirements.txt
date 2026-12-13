@@ -5,7 +5,7 @@ botocore==1.40.69
 certifi==2026.10.19
 chardet==3.0.4
 charset-normalizer==2.0.2
-Django==5.2.17
+Django==5.2.20
 django-common-helpers==0.9.0
 django-cron @ git+https://github.com/jorenham/django-cron.git@ef73c9ac8f33ff9bfa0772ec8c39b84dac47b7b2
 django-dbbackup==4.3.0
